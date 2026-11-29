@@ -1,0 +1,41 @@
+{
+  "name": "claude-md-linter",
+  "version": "0.1.0",
+  "description": "Lint CLAUDE.md files for Claude Code: length, vague or contradictory rules, duplicates, missing sections, and leaked secrets.",
+  "type": "module",
+  "bin": {
+    "claude-md-linter": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude-md",
+    "claude.md",
+    "claude-code",
+    "claude",
+    "lint",
+    "linter",
+    "memory",
+    "agents-md",
+    "context",
+    "anthropic",
+    "ai-agent",
+    "cli"
+  ],
+  "author": "VibeHub (AW3 Technology, Inc.)",
+  "license": "MIT",
+  "homepage": "https://www.vibehub.co/tools/claude-md-linter",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aw3-technology/claude-md-linter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aw3-technology/claude-md-linter/issues"
+  }
+}
